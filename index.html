@@ -1,15 +1,365 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Kanjaporn Puttarak | Personal Profile</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #f8f7ff, #eee9ff);
+            color: #2d2d3a;
+            min-height: 100vh;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #7357d9;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #7357d9;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .profile {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #b9a7ff, #7357d9);
+            margin: 0 auto 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 50px;
+            font-weight: bold;
+            box-shadow: 0 15px 40px rgba(115, 87, 217, 0.25);
+        }
+
+        .hello {
+            color: #7357d9;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        h1 span {
+            color: #7357d9;
+        }
+
+        .subtitle {
+            font-size: 20px;
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 28px;
+            background: #7357d9;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(115, 87, 217, 0.3);
+        }
+
+        /* About */
+        section {
+            padding: 80px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 35px;
+            margin-bottom: 45px;
+        }
+
+        .section-title span {
+            color: #7357d9;
+        }
+
+        .cards {
+            max-width: 1000px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.75);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(70, 50, 120, 0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card h3 {
+            color: #7357d9;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* Skills */
+        .skills {
+            max-width: 800px;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill {
+            background: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            color: #7357d9;
+            box-shadow: 0 5px 15px rgba(70, 50, 120, 0.08);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #2d2d3a;
+            color: #ddd;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+
+            h1 {
+                font-size: 40px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                padding: 20px;
+            }
+
+            nav a {
+                margin-left: 10px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Kanjaporn Puttarak</h1>
-    <p>6823765174 / dx</p>
-    <p>แอปที่อยากสร้างในวิชานี้: instagram</p>
-    <a href="https://github.com/kunjiput">GitHub ของฉัน</a>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">KP.</div>
+
+        <div>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <div class="hero">
+
+        <div class="hero-content">
+
+            <!-- เปลี่ยนตัวอักษรตรงนี้เป็นรูปของตัวเองได้ -->
+            <div class="profile">
+                KP
+            </div>
+
+            <p class="hello">Hello, I'm</p>
+
+            <h1>
+                Kanjaporn <span>Puttarak</span>
+            </h1>
+
+            <p class="subtitle">
+                Student • Digital Business • Technology Enthusiast
+                <br>
+                Interested in creating ideas, solving problems,
+                and turning technology into meaningful solutions.
+            </p>
+
+            <a href="#about" class="button">
+                Get to know me
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- About Section -->
+    <section id="about">
+
+        <h2 class="section-title">
+            About <span>Me</span>
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🎓 Education</h3>
+
+                <p>
+                    I am a university student interested in
+                    Digital Business, Technology and Innovation.
+                    I enjoy learning how technology can be used
+                    to solve real-world problems.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3>💡 Interests</h3>
+
+                <p>
+                    My interests include technology, data,
+                    digital products, business strategy and
+                    discovering new ideas.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3>🚀 Goal</h3>
+
+                <p>
+                    My goal is to develop both business and
+                    technical skills and become someone who can
+                    connect technology with real business needs.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills">
+
+        <h2 class="section-title">
+            My <span>Skills</span>
+        </h2>
+
+        <div class="skills">
+
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Python</div>
+            <div class="skill">Data Analysis</div>
+            <div class="skill">Business Analysis</div>
+            <div class="skill">Problem Solving</div>
+            <div class="skill">Digital Business</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <h2 class="section-title">
+            Let's <span>Connect</span>
+        </h2>
+
+        <div style="
+            max-width: 600px;
+            margin: auto;
+            text-align: center;
+            line-height: 2;
+            color: #666;
+        ">
+
+            <p>
+                📧 Email: your@email.com
+            </p>
+
+            <p>
+                💻 GitHub: github.com/yourusername
+            </p>
+
+            <p>
+                📱 Instagram: @yourusername
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Kanjaporn Puttarak. All Rights Reserved.
+    </footer>
 
 </body>
 </html>
+```
